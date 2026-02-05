@@ -1,0 +1,1688 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Careers at Fusion5 Technologies | Build the Future</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="./assets/images/F5LOGO.jpeg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#F97316",
+              "primary-hover": "#ea580c",
+              "background-light": "#F8F9FA",
+              "background-dark": "#111827",
+              "text-light": "#1F2937",
+              "text-dark": "#F3F4F6",
+              "card-light": "#FFFFFF",
+              "card-dark": "#1F2937",
+              "secondary-text": "#6B7280",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+            },
+            borderRadius: { DEFAULT: "0.5rem" },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* =========================================
+         3. SHARED CSS (EXACT COPY FROM ABOUT.HTML)
+         ========================================= */
+      :root {
+        --primary: #ff8c1a;
+        --primary-dark: #e67300;
+        --secondary: #3b82f6;
+        --dark: #0f172a;
+        --darker: #020617;
+        --muted: #64748b;
+        --bg: #f8fafc;
+        --white: #ffffff;
+        --soft: #f1f5f9;
+        --border: #e2e8f0;
+        --container: 1200px;
+        --font-family: "Inter", sans-serif;
+        --gradient: linear-gradient(135deg, #ff8c1a, #ff5e00);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family:
+          "Inter",
+          system-ui,
+          -apple-system,
+          sans-serif;
+        background: var(--bg);
+        color: var(--dark);
+        line-height: 1.65;
+        overflow-x: hidden;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        width: 100%;
+        position: relative;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+        transition: 0.3s;
+      }
+      ul {
+        list-style: none;
+      }
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      .container {
+        max-width: var(--container) !important;
+        margin: auto;
+        padding: 0 24px;
+        width: 100%;
+      }
+
+      /* HEADER STYLES */
+      .header {
+        position: sticky;
+        top: 0;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        z-index: 1000;
+      }
+      .header-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 80px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 26px;
+        font-weight: 800;
+        color: var(--dark);
+        font-family: "Outfit", sans-serif;
+        line-height: 1.2;
+      }
+      .logo span {
+        color: var(--primary);
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        transition: 0.3s;
+      }
+      .nav-link {
+        padding: 8px 16px;
+        font-weight: 500;
+        color: var(--dark);
+        border-radius: 8px;
+        transition: 0.3s;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      .nav-link:hover {
+        color: var(--primary);
+        background: rgba(255, 140, 26, 0.05);
+      }
+
+      .nav-dropdown {
+        position: relative;
+      }
+      @media (min-width: 993px) {
+        .nav-dropdown:hover .dropdown-menu {
+          opacity: 1;
+          visibility: visible;
+          transform: translateX(-50%) translateY(0);
+        }
+      }
+      .dropdown-menu {
+        position: absolute;
+        top: 100%;
+        left: 50%;
+        transform: translateX(-50%) translateY(10px);
+        width: 260px;
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        padding: 8px;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.25s ease;
+        z-index: 1001;
+      }
+      .dropdown-item {
+        display: block;
+        padding: 12px 16px;
+        border-radius: 8px;
+        font-size: 0.95rem;
+        color: var(--dark);
+      }
+      .dropdown-item:hover {
+        background: var(--soft);
+        color: var(--primary);
+      }
+
+      .btn-header {
+        background: var(--dark);
+        color: white;
+        padding: 10px 24px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        margin-left: 16px;
+      }
+      .btn-header:hover {
+        background: var(--primary);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(255, 140, 26, 0.3);
+        color: white;
+      }
+
+      .hamburger {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 24px;
+        cursor: pointer;
+        color: var(--dark);
+      }
+
+      /* =========================================
+           4. NEW FOOTER CSS (MATCHING ABOUT.HTML)
+         ========================================= */
+      .footer {
+        background: var(--darker);
+        color: white;
+        padding: 80px 0 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        font-family: "Outfit", sans-serif;
+        margin-top: auto;
+      }
+
+      /* Default Desktop Grid (4 Columns) */
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1.5fr;
+        gap: 60px;
+        margin-bottom: 60px;
+      }
+
+      /* Fix to override global p styles */
+      .footer p {
+        font-size: 1rem;
+        color: inherit;
+        max-width: none;
+        line-height: 1.65;
+        margin-bottom: 0px;
+      }
+
+      .footer-info p {
+        color: #94a3b8;
+        margin: 20px 0;
+        max-width: 300px;
+        line-height: 1.6;
+      }
+      .footer h4 {
+        color: white;
+        font-size: 1.1rem;
+        margin-bottom: 24px;
+        font-weight: 600;
+      }
+      .footer-links a {
+        display: block;
+        color: #94a3b8;
+        margin-bottom: 12px;
+        transition: 0.2s;
+        font-family: "Inter", sans-serif;
+      }
+      .footer-links a:hover {
+        color: var(--primary);
+        transform: translateX(5px);
+      }
+      .footer-social {
+        display: flex;
+        gap: 16px;
+      }
+      .social-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.05);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        transition: 0.3s;
+      }
+      .social-btn:hover {
+        background: var(--primary);
+        transform: translateY(-3px);
+      }
+      .copyright {
+        text-align: center;
+        padding-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        color: #64748b;
+        font-size: 0.9rem;
+        font-family: "Inter", sans-serif;
+      }
+
+      /* Helper class */
+      .hide-on-mobile {
+        display: block;
+      }
+
+      /* TABLET VIEW (768px to 1024px) - 2x2 Grid  */
+      @media (max-width: 1024px) {
+        .footer-grid {
+          grid-template-columns: 1fr 1fr; /* Exactly 2 columns */
+          gap: 50px 30px;
+        }
+        /* Ensure all sections are visible in Tablet view */
+        .hide-on-mobile {
+          display: block !important;
+        }
+      }
+
+      /* MOBILE VIEW (Strictly BELOW 768px) */
+      @media (max-width: 767px) {
+        .footer-grid {
+          grid-template-columns: 1fr; /* 1 Column */
+          gap: 40px;
+        }
+        /* Now hide the extra sections only on truly small screens */
+        .hide-on-mobile {
+          display: none !important;
+        }
+      }
+
+      /* RESPONSIVE HEADER & COMMON */
+      @media (max-width: 1024px) {
+        .header-inner {
+          padding: 0 32px;
+        }
+      }
+      @media (max-width: 992px) {
+        .hamburger {
+          display: block;
+        }
+        .nav {
+          display: none;
+        }
+        .nav.active {
+          display: flex;
+          position: absolute;
+          top: 80px;
+          left: 0;
+          right: 0;
+          flex-direction: column;
+          background: white;
+          padding: 20px;
+          box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+          align-items: flex-start;
+          z-index: 999;
+          border-bottom: 1px solid var(--border);
+          max-height: calc(100vh - 80px);
+          overflow-y: auto;
+        }
+        .nav.active .nav-link {
+          width: 100%;
+          padding: 12px 0;
+          border-bottom: 1px solid var(--soft);
+          border-radius: 0;
+        }
+        .nav.active .nav-dropdown {
+          width: 100%;
+        }
+        .nav.active .dropdown-menu {
+          position: static;
+          width: 100%;
+          transform: none;
+          box-shadow: none;
+          border: none;
+          padding-left: 20px;
+          display: none;
+          opacity: 1;
+          visibility: visible;
+          background: var(--soft);
+          margin: 5px 0;
+        }
+        .nav.active .dropdown-menu.show-mobile {
+          display: block;
+        }
+        .nav.active .btn-header {
+          display: block;
+          background: transparent;
+          color: var(--dark);
+          padding: 12px 0;
+          border-radius: 0;
+          margin: 0;
+          width: 100%;
+          text-align: left;
+          box-shadow: none;
+          font-weight: 500;
+          border-bottom: 1px solid var(--soft);
+          font-size: 16px;
+        }
+        .logo {
+          font-size: 20px;
+          gap: 8px;
+        }
+      }
+      @media (max-width: 480px) {
+        .logo {
+          font-size: 18px;
+        }
+        .container {
+          padding: 0 16px;
+        }
+      }
+
+      /* =========================================
+         5. CAREERS PAGE SPECIFIC CSS
+         ========================================= */
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Outfit", sans-serif;
+        line-height: 1.2;
+        color: var(--dark);
+      }
+
+      /* Careers Hero */
+      .careers-hero {
+        position: relative;
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        background: var(--darker);
+        overflow: hidden;
+        padding: 120px 0;
+        margin-top: -1px;
+      }
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        background-image: url("https://www.shutterstock.com/image-photo/employees-women-happy-office-handshake-600nw-2525980523.jpg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        opacity: 0.7;
+        z-index: 0;
+      }
+      .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to right,
+          rgba(2, 6, 23, 0.3) 0%,
+          rgba(2, 6, 23, 0.5) 50%,
+          rgba(2, 6, 23, 0.2) 100%
+        );
+        z-index: 1;
+      }
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 800px;
+        color: white;
+      }
+      .hero-badge {
+        display: inline-block;
+        padding: 6px 16px;
+        background: rgba(255, 140, 26, 0.2);
+        color: var(--primary);
+        border: 1px solid var(--primary);
+        border-radius: 50px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        margin-bottom: 24px;
+        backdrop-filter: blur(5px);
+      }
+      .careers-hero h1 {
+        font-size: clamp(2.5rem, 5vw, 4.5rem);
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        line-height: 1.1;
+        margin-bottom: 24px;
+        background: linear-gradient(to right, #fff, #cbd5e1);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .careers-hero p {
+        font-size: 1.25rem;
+        color: #94a3b8;
+        margin-bottom: 40px;
+        max-width: 650px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 14px 32px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 1rem;
+        transition: 0.3s;
+        cursor: pointer;
+        text-align: center;
+      }
+      .btn-primary {
+        background: var(--gradient);
+        color: white;
+        border: none;
+        box-shadow: 0 10px 25px rgba(255, 140, 26, 0.4);
+      }
+      .btn-primary:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 20px 40px rgba(255, 140, 26, 0.5);
+      }
+      .btn-outline {
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        color: white;
+      }
+      .btn-outline:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: white;
+      }
+
+      /* Stats, Benefits, Values, Process, Jobs, Modal CSS */
+      .section {
+        padding: 100px 0;
+      }
+      .section-header {
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 60px;
+      }
+      .section-header h2 {
+        font-size: 2.5rem;
+        margin-bottom: 16px;
+      }
+      .section-header p {
+        color: var(--muted);
+        font-size: 1.1rem;
+      }
+
+      .stats-section {
+        background: var(--white);
+        padding: 60px 0;
+        border-bottom: 1px solid var(--border);
+      }
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        text-align: center;
+      }
+      .stat-item h3 {
+        font-size: 2.5rem;
+        color: var(--primary);
+        margin-bottom: 4px;
+      }
+      .stat-item p {
+        color: var(--muted);
+        font-weight: 500;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+      }
+
+      /* BENEFIT CARD STYLING */
+      .benefit-card,
+      .value-card,
+      .job-card,
+      .testimonial-card {
+        padding: 32px;
+        border-radius: 16px;
+        transition: 0.3s;
+        height: 100%;
+      }
+
+      .benefit-card {
+        background: var(--white);
+        border: 1px solid var(--soft);
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+        text-align: left;
+      }
+
+      .benefit-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+      }
+
+      .benefit-icon {
+        width: 56px;
+        height: 56px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        margin-bottom: 20px;
+        background: #fff7ed;
+        color: var(--primary);
+      }
+
+      .benefit-card h3 {
+        font-size: 1.25rem;
+        font-weight: 700;
+        margin-bottom: 12px;
+        color: var(--dark);
+      }
+
+      .benefit-card p {
+        color: var(--muted);
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+      /* Values Section Styles */
+      .values-section {
+        background: var(--darker);
+        color: white;
+      }
+      .value-card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      .value-card h3,
+      .values-section h2 {
+        color: white;
+      }
+      .value-icon {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        margin-bottom: 24px;
+        background: rgba(255, 140, 26, 0.2);
+        color: var(--primary);
+      }
+
+      /* PROCESS SECTION */
+      .process-section {
+        background: var(--white);
+      }
+      .process-steps {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        position: relative;
+      }
+      .process-steps::after {
+        content: "";
+        position: absolute;
+        top: 40px;
+        left: 60px;
+        right: 60px;
+        height: 2px;
+        background: var(--soft);
+        z-index: 0;
+      }
+      .process-step {
+        position: relative;
+        z-index: 1;
+        text-align: center;
+        cursor: pointer;
+      }
+      .step-number {
+        width: 80px;
+        height: 80px;
+        background: var(--white);
+        border: 2px solid var(--primary);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        font-weight: 800;
+        color: var(--primary);
+        margin: 0 auto 24px;
+        transition: all 0.3s ease;
+      }
+      .process-step:hover .step-number {
+        background: var(--primary);
+        color: white;
+        transform: scale(1.1);
+        box-shadow: 0 10px 25px rgba(255, 140, 26, 0.4);
+      }
+
+      /* TECH STACK */
+      .tech-section {
+        background: #f8fafc;
+        border-top: 1px solid var(--border);
+      }
+
+      .tech-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+      }
+
+      .tech-card {
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 30px 20px;
+        text-align: center;
+        transition: 0.3s;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .tech-card:hover {
+        border-color: var(--primary);
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      }
+
+      /* Real-time floating animation */
+      @keyframes float-icon {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+      }
+
+      .tech-icon-wrapper {
+        width: 70px;
+        height: 70px;
+        background: var(--soft);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 32px;
+        color: var(--primary);
+        animation: float-icon 3s ease-in-out infinite;
+      }
+
+      /* Stagger animations */
+      .tech-card:nth-child(even) .tech-icon-wrapper {
+        animation-delay: 1.5s;
+        animation-duration: 4s;
+      }
+      .tech-card:nth-child(3n) .tech-icon-wrapper {
+        animation-delay: 0.5s;
+      }
+
+      .tech-card h4 {
+        font-size: 1.1rem;
+        font-weight: 700;
+        margin: 0;
+      }
+
+      .tech-card p {
+        font-size: 0.9rem;
+        color: var(--muted);
+        margin: 0;
+      }
+
+      @media (max-width: 992px) {
+        .tech-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 576px) {
+        .tech-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .job-card {
+        border: 1px solid var(--border);
+        padding: 32px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        background: var(--white);
+      }
+      .job-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+        border-color: var(--border);
+      }
+      .job-tags {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .job-tag {
+        padding: 6px 14px;
+        border-radius: 50px;
+        font-size: 0.8rem;
+        background: var(--soft);
+        color: var(--muted);
+      }
+      .btn-apply {
+        text-align: center;
+        padding: 12px;
+        background: var(--dark);
+        color: white;
+        border-radius: 12px;
+        margin-top: auto;
+      }
+      .btn-apply:hover {
+        background: var(--primary);
+      }
+
+      .cta-section {
+        background: var(--gradient);
+        color: white;
+        text-align: center;
+        padding: 100px 0;
+      }
+      .btn-white {
+        background: white;
+        color: var(--primary);
+        margin-top: 20px;
+      }
+      .btn-white:hover {
+        background: var(--dark);
+        color: white;
+      }
+
+      /* MODAL */
+      .modal-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.8);
+        backdrop-filter: blur(5px);
+        z-index: 2000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        visibility: hidden;
+        transition: 0.3s;
+        padding: 20px;
+      }
+      .modal-overlay.active {
+        opacity: 1;
+        visibility: visible;
+      }
+      .modal-content {
+        background: white;
+        width: 100%;
+        max-width: 500px;
+        border-radius: 20px;
+        padding: 32px;
+        position: relative;
+        transform: translateY(20px);
+        transition: 0.3s;
+        max-height: 90vh;
+        overflow-y: auto;
+      }
+      .modal-overlay.active .modal-content {
+        transform: translateY(0);
+      }
+      .form-input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+      }
+      .file-drop {
+        border: 2px dashed var(--border);
+        padding: 30px;
+        text-align: center;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .file-drop:hover {
+        border-color: var(--primary);
+        background: var(--soft);
+      }
+      .file-drop.file-selected {
+        border-color: var(--primary);
+        background: rgba(255, 140, 26, 0.1);
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.8s ease;
+      }
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Responsive adjustments */
+      @media (max-width: 1024px) {
+        .process-steps {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 40px;
+        }
+        .process-steps::after {
+          display: none;
+        }
+        .stats-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 768px) {
+        .grid-3 {
+          grid-template-columns: 1fr;
+        }
+        .process-steps {
+          grid-template-columns: 1fr;
+        }
+        .stats-grid {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+        .hero-actions {
+          flex-direction: column;
+          gap: 12px;
+        }
+        .careers-hero {
+          padding: 80px 0;
+        }
+        .careers-hero h1 {
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          Fusion5 <span>Technologies</span>
+        </a>
+
+        <nav class="nav" id="nav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <div class="nav-dropdown">
+            <a href="#" class="nav-link" id="services-toggle"
+              >Services
+              <i
+                class="fa-solid fa-chevron-down"
+                style="font-size: 0.7em; margin-left: 4px; transition: 0.3s"
+              ></i
+            ></a>
+            <div class="dropdown-menu" id="services-menu">
+              <a href="services/ai.html" class="dropdown-item"
+                >Artificial Intelligence</a
+              >
+              <a href="services/cloud.html" class="dropdown-item"
+                >Cloud Computing</a
+              >
+              <a href="services/data-analytics.html" class="dropdown-item"
+                >Data Analytics</a
+              >
+              <a href="services/cyber-security.html" class="dropdown-item"
+                >Cyber Security</a
+              >
+            </div>
+          </div>
+          <a href="projects.html" class="nav-link">Projects</a>
+          <a
+            href="careers.html"
+            class="nav-link"
+            style="color: var(--primary); background: rgba(255, 140, 26, 0.05)"
+            >Careers</a
+          >
+          <a href="contact.html" class="btn-header">Let's Talk</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <section class="careers-hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <div class="hero-badge">Join the Team</div>
+        <h1>Innovate with Impact in <br />India & Beyond</h1>
+        <p>
+          Build the next generation of digital solutions with a team of
+          passionate innovators. At Fusion5 Technologies, your work matters.
+        </p>
+        <div
+          class="hero-actions"
+          style="display: flex; gap: 16px; flex-wrap: wrap"
+        >
+          <a href="#positions" class="btn btn-primary">View Open Positions</a>
+          <a href="#culture" class="btn btn-outline">Our Culture</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats-section reveal">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <h3>150+</h3>
+            <p>Team Members</p>
+          </div>
+          <div class="stat-item">
+            <h3>500+</h3>
+            <p>Projects Delivered</p>
+          </div>
+          <div class="stat-item">
+            <h3>10+</h3>
+            <p>Global Offices</p>
+          </div>
+          <div class="stat-item">
+            <h3>4.9/5</h3>
+            <p>Employee Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section benefits">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Why Join Fusion5?</h2>
+          <p>
+            We believe in nurturing talent and providing an environment where
+            you can do your best work.
+          </p>
+        </div>
+        <div class="grid-3">
+          <div class="benefit-card reveal">
+            <div class="benefit-icon"><i class="fa-solid fa-rocket"></i></div>
+            <h3>Innovation First</h3>
+            <p>Work on cutting-edge technologies and challenging projects.</p>
+          </div>
+          <div class="benefit-card reveal">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3>Continuous Learning</h3>
+            <p>We sponsor certifications and workshops to help you grow.</p>
+          </div>
+          <div class="benefit-card reveal">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <h3>Health & Wellness</h3>
+            <p>Comprehensive health insurance and mental wellness programs.</p>
+          </div>
+
+          <div class="benefit-card reveal">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <h3>Remote Friendly</h3>
+            <p>
+              Flexible work options including remote and hybrid models to suit
+              your lifestyle.
+            </p>
+          </div>
+          <div class="benefit-card reveal">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-sack-dollar"></i>
+            </div>
+            <h3>Competitive Pay</h3>
+            <p>
+              Marketing-leading salaries, performance bonuses, and equity
+              options.
+            </p>
+          </div>
+          <div class="benefit-card reveal">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-people-group"></i>
+            </div>
+            <h3>Inclusive Culture</h3>
+            <p>
+              A diverse and inclusive workplace where every voice is heard and
+              valued.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="culture" class="section values-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Our Core Values</h2>
+          <p>The principles that guide our decisions and shape our culture.</p>
+        </div>
+        <div class="grid-3">
+          <div class="value-card reveal">
+            <div class="value-icon"><i class="fa-solid fa-lightbulb"></i></div>
+            <h3>Innovation</h3>
+            <p>We constantly push boundaries to solve complex problems.</p>
+          </div>
+          <div class="value-card reveal">
+            <div class="value-icon"><i class="fa-solid fa-handshake"></i></div>
+            <h3>Integrity</h3>
+            <p>We build trust through transparency and honesty.</p>
+          </div>
+          <div class="value-card reveal">
+            <div class="value-icon"><i class="fa-solid fa-users"></i></div>
+            <h3>Collaboration</h3>
+            <p>We believe in the power of working together.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Our Hiring Process</h2>
+          <p>A simple, transparent journey to joining our team.</p>
+        </div>
+        <div class="process-steps">
+          <div class="process-step reveal">
+            <div class="step-number">01</div>
+            <h4>Application</h4>
+            <p>Submit your resume and portfolio.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">02</div>
+            <h4>Screening</h4>
+            <p>A quick call with our HR team.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">03</div>
+            <h4>Technical</h4>
+            <p>Deep dive into your skills.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">04</div>
+            <h4>Offer</h4>
+            <p>Welcome aboard!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tech-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Our Technology Stack</h2>
+          <p>
+            We build with the latest tools and frameworks to deliver world-class
+            solutions.
+          </p>
+        </div>
+        <div class="tech-grid reveal">
+          <div class="tech-card">
+            <div class="tech-icon-wrapper">
+              <i class="fa-brands fa-react"></i>
+            </div>
+            <h4>Frontend</h4>
+            <p>React, Next.js, Tailwind</p>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-icon-wrapper">
+              <i class="fa-brands fa-node-js"></i>
+            </div>
+            <h4>Backend</h4>
+            <p>Node.js, Python, Go</p>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-icon-wrapper">
+              <i class="fa-brands fa-aws"></i>
+            </div>
+            <h4>Cloud</h4>
+            <p>AWS, Azure, GCP</p>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-icon-wrapper">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <h4>AI & ML</h4>
+            <p>PyTorch, TensorFlow</p>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-icon-wrapper">
+              <i class="fa-brands fa-docker"></i>
+            </div>
+            <h4>DevOps</h4>
+            <p>Docker, Kubernetes</p>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-icon-wrapper">
+              <i class="fa-brands fa-figma"></i>
+            </div>
+            <h4>Design</h4>
+            <p>Figma, Adobe XD</p>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-icon-wrapper">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <h4>Data</h4>
+            <p>MongoDB, PostgreSQL</p>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-icon-wrapper">
+              <i class="fa-solid fa-mobile-screen"></i>
+            </div>
+            <h4>Mobile</h4>
+            <p>Flutter, React Native</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="positions" class="section jobs-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Current Openings</h2>
+          <p>Find the role that fits your unique skills and passions.</p>
+        </div>
+        <div class="grid-3">
+          <div class="job-card reveal">
+            <span
+              style="
+                font-weight: 700;
+                color: var(--primary);
+                text-transform: uppercase;
+                font-size: 0.85rem;
+              "
+              >Engineering</span
+            >
+            <div><h3>Senior Frontend Engineer</h3></div>
+            <div
+              style="
+                display: flex;
+                gap: 16px;
+                color: var(--muted);
+                font-size: 0.9rem;
+              "
+            >
+              <span><i class="fa-solid fa-location-dot"></i> Bangalore</span>
+              <span><i class="fa-solid fa-briefcase"></i> 5+ Years</span>
+            </div>
+            <div class="job-tags">
+              <span class="job-tag">React</span
+              ><span class="job-tag">TypeScript</span>
+            </div>
+            <p style="margin-top: 16px; color: var(--muted)">
+              Lead our frontend team in building scalable web applications.
+            </p>
+            <a href="#" class="btn-apply">Apply Now</a>
+          </div>
+
+          <div class="job-card reveal">
+            <span
+              style="
+                font-weight: 700;
+                color: var(--primary);
+                text-transform: uppercase;
+                font-size: 0.85rem;
+              "
+              >Research</span
+            >
+            <div><h3>AI/ML Researcher</h3></div>
+            <div
+              style="
+                display: flex;
+                gap: 16px;
+                color: var(--muted);
+                font-size: 0.9rem;
+              "
+            >
+              <span><i class="fa-solid fa-location-dot"></i> Hyderabad</span>
+              <span><i class="fa-solid fa-briefcase"></i> 3+ Years</span>
+            </div>
+            <div class="job-tags">
+              <span class="job-tag">Python</span
+              ><span class="job-tag">PyTorch</span>
+            </div>
+            <p style="margin-top: 16px; color: var(--muted)">
+              Develop state-of-the-art machine learning models.
+            </p>
+            <a href="#" class="btn-apply">Apply Now</a>
+          </div>
+
+          <div class="job-card reveal">
+            <span
+              style="
+                font-weight: 700;
+                color: var(--primary);
+                text-transform: uppercase;
+                font-size: 0.85rem;
+              "
+              >Cloud</span
+            >
+            <div><h3>Cloud Architect</h3></div>
+            <div
+              style="
+                display: flex;
+                gap: 16px;
+                color: var(--muted);
+                font-size: 0.9rem;
+              "
+            >
+              <span><i class="fa-solid fa-location-dot"></i> Pune</span>
+              <span><i class="fa-solid fa-briefcase"></i> 7+ Years</span>
+            </div>
+            <div class="job-tags">
+              <span class="job-tag">AWS</span
+              ><span class="job-tag">Kubernetes</span>
+            </div>
+            <p style="margin-top: 16px; color: var(--muted)">
+              Design secure, scalable cloud architectures.
+            </p>
+            <a href="#" class="btn-apply">Apply Now</a>
+          </div>
+
+          <div class="job-card reveal">
+            <span
+              style="
+                font-weight: 700;
+                color: var(--primary);
+                text-transform: uppercase;
+                font-size: 0.85rem;
+              "
+              >Engineering</span
+            >
+            <div><h3>Backend Developer</h3></div>
+            <div
+              style="
+                display: flex;
+                gap: 16px;
+                color: var(--muted);
+                font-size: 0.9rem;
+              "
+            >
+              <span><i class="fa-solid fa-location-dot"></i> Hyderabad</span>
+              <span><i class="fa-solid fa-briefcase"></i> 3+ Years</span>
+            </div>
+            <div class="job-tags">
+              <span class="job-tag">Node.js</span
+              ><span class="job-tag">MongoDB</span>
+            </div>
+            <p style="margin-top: 16px; color: var(--muted)">
+              Build robust APIs and microservices for high-traffic applications.
+            </p>
+            <a href="#" class="btn-apply">Apply Now</a>
+          </div>
+
+          <div class="job-card reveal">
+            <span
+              style="
+                font-weight: 700;
+                color: var(--primary);
+                text-transform: uppercase;
+                font-size: 0.85rem;
+              "
+              >Design</span
+            >
+            <div><h3>Senior UI/UX Designer</h3></div>
+            <div
+              style="
+                display: flex;
+                gap: 16px;
+                color: var(--muted);
+                font-size: 0.9rem;
+              "
+            >
+              <span><i class="fa-solid fa-location-dot"></i> Bangalore</span>
+              <span><i class="fa-solid fa-briefcase"></i> 5+ Years</span>
+            </div>
+            <div class="job-tags">
+              <span class="job-tag">Figma</span
+              ><span class="job-tag">Prototyping</span>
+            </div>
+            <p style="margin-top: 16px; color: var(--muted)">
+              Craft intuitive user journeys and beautiful interfaces for complex
+              products.
+            </p>
+            <a href="#" class="btn-apply">Apply Now</a>
+          </div>
+
+          <div class="job-card reveal">
+            <span
+              style="
+                font-weight: 700;
+                color: var(--primary);
+                text-transform: uppercase;
+                font-size: 0.85rem;
+              "
+              >Marketing</span
+            >
+            <div><h3>Digital Marketing Lead</h3></div>
+            <div
+              style="
+                display: flex;
+                gap: 16px;
+                color: var(--muted);
+                font-size: 0.9rem;
+              "
+            >
+              <span><i class="fa-solid fa-location-dot"></i> Mumbai</span>
+              <span><i class="fa-solid fa-briefcase"></i> 4+ Years</span>
+            </div>
+            <div class="job-tags">
+              <span class="job-tag">SEO</span
+              ><span class="job-tag">Content Strategy</span>
+            </div>
+            <p style="margin-top: 16px; color: var(--muted)">
+              Drive our digital presence and execute growth marketing
+              strategies.
+            </p>
+            <a href="#" class="btn-apply">Apply Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="section-header reveal">
+        <h2>Join Our Talent Community</h2>
+        <p style="color: white">
+          We are always looking for talented individuals. Send us your resume.
+        </p>
+        <a href="contact.html" class="btn btn-white">Contact Us</a>
+      </div>
+    </section>
+
+    <div class="modal-overlay" id="applyModal">
+      <div class="modal-content">
+        <button class="modal-close" id="closeModal">
+          <i class="fa-solid fa-times"></i>
+        </button>
+        <div style="margin-bottom: 24px">
+          <h3 id="modalJobTitle" style="font-size: 1.5rem; margin-bottom: 8px">
+            Apply for Role
+          </h3>
+          <p style="font-size: 0.95rem; color: var(--muted)">
+            Fill out the form below.
+          </p>
+        </div>
+        <form id="applicationForm">
+          <div style="margin-bottom: 20px">
+            <label style="display: block; font-weight: 500; margin-bottom: 8px"
+              >Full Name</label
+            >
+            <input
+              type="text"
+              class="form-input"
+              required
+              placeholder="e.g. Alex Morgan"
+            />
+          </div>
+          <div style="margin-bottom: 20px">
+            <label style="display: block; font-weight: 500; margin-bottom: 8px"
+              >Email</label
+            >
+            <input
+              type="email"
+              class="form-input"
+              required
+              placeholder="alex@example.com"
+            />
+          </div>
+          <div style="margin-bottom: 20px">
+            <label style="display: block; font-weight: 500; margin-bottom: 8px"
+              >Resume / CV</label
+            >
+            <input
+              type="file"
+              id="resumeUpload"
+              style="display: none"
+              required
+            />
+            <div
+              class="file-drop"
+              id="dropZone"
+              onclick="document.getElementById('resumeUpload').click()"
+            >
+              <i
+                class="fa-solid fa-cloud-arrow-up"
+                style="
+                  font-size: 24px;
+                  color: var(--primary);
+                  margin-bottom: 8px;
+                "
+              ></i>
+              <p>Click to upload PDF</p>
+            </div>
+            <p
+              id="fileName"
+              style="font-size: 0.8rem; color: var(--primary); margin-top: 5px"
+            ></p>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%">
+            Submit Application
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-info">
+            <a href="index.html" class="logo" style="color: white">
+              Fusion5 <span>Technologies</span>
+            </a>
+            <p>
+              Empowering enterprises with next-generation technology solutions.
+              From cloud infrastructure to cognitive computing, we build the
+              future.
+            </p>
+            <div class="footer-social">
+              <a href="#" class="social-btn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="social-btn"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a href="#" class="social-btn"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-links hide-on-mobile">
+            <h4>Services</h4>
+            <a href="services/ai.html">Artificial Intelligence</a>
+            <a href="services/cloud.html">Cloud Solutions</a>
+            <a href="services/data-analytics.html">Data Analytics</a>
+            <a href="services/cyber-security.html">Cyber Security</a>
+          </div>
+
+          <div class="footer-links">
+            <h4>Company</h4>
+            <a href="about.html">About Us</a>
+            <a href="projects.html">Projects</a>
+            <a href="careers.html">Careers</a>
+            <a href="contact.html">Contact</a>
+          </div>
+
+          <div class="footer-links hide-on-mobile">
+            <h4>Contact Us</h4>
+            <a href="mailto:hrmanager@fusion5-tech.com">
+              <i
+                class="fa-solid fa-envelope"
+                style="margin-right: 8px; color: var(--primary)"
+              ></i>
+              hrmanager@fusion5-tech.com
+            </a>
+            <a href="tel:+91-9603985175">
+              <i
+                class="fa-solid fa-phone"
+                style="margin-right: 8px; color: var(--primary)"
+              ></i>
+              +91-9603985175
+            </a>
+            <p>
+              <i
+                class="fa-solid fa-location-dot"
+                style="margin-right: 8px; color: var(--primary)"
+              ></i>
+              Madhapur, 100 ft road<br />Hyderabad, 500081
+            </p>
+          </div>
+        </div>
+
+        <div class="copyright">
+          © 2025 Fusion5 Technologies Consulting. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      /* 1. SHARED HEADER LOGIC (EXACT COPY) */
+      const hamburger = document.getElementById("hamburger");
+      const nav = document.getElementById("nav");
+      const servicesToggle = document.getElementById("services-toggle");
+      const servicesMenu = document.getElementById("services-menu");
+      const servicesIcon = servicesToggle
+        ? servicesToggle.querySelector("i")
+        : null;
+
+      if (hamburger && nav) {
+        hamburger.addEventListener("click", () => {
+          nav.classList.toggle("active");
+          hamburger.innerHTML = nav.classList.contains("active")
+            ? '<i class="fa-solid fa-xmark"></i>'
+            : '<i class="fa-solid fa-bars"></i>';
+        });
+      }
+
+      if (servicesToggle && servicesMenu) {
+        servicesToggle.addEventListener("click", (e) => {
+          if (window.innerWidth <= 992) {
+            e.preventDefault();
+            servicesMenu.classList.toggle("show-mobile");
+            if (servicesIcon) {
+              servicesIcon.style.transform = servicesMenu.classList.contains(
+                "show-mobile",
+              )
+                ? "rotate(180deg)"
+                : "rotate(0deg)";
+            }
+          }
+        });
+      }
+
+      /* 2. CAREERS SPECIFIC LOGIC */
+      // Reveal Animation
+      const reveals = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) entry.target.classList.add("active");
+          });
+        },
+        { threshold: 0.1 },
+      );
+      reveals.forEach((el) => observer.observe(el));
+
+      // Modal Logic
+      const modal = document.getElementById("applyModal");
+      const closeModal = document.getElementById("closeModal");
+      const applyButtons = document.querySelectorAll(".btn-apply");
+      const modalJobTitle = document.getElementById("modalJobTitle");
+      const fileInput = document.getElementById("resumeUpload");
+      const dropZone = document.getElementById("dropZone");
+      const fileNameDisplay = document.getElementById("fileName");
+      const form = document.getElementById("applicationForm");
+
+      applyButtons.forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          const card = btn.closest(".job-card");
+          const title = card.querySelector("h3").innerText;
+          modalJobTitle.innerText = `Apply for ${title}`;
+          modal.classList.add("active");
+          document.body.style.overflow = "hidden";
+          form.reset();
+          fileNameDisplay.textContent = "";
+          dropZone.classList.remove("file-selected");
+        });
+      });
+
+      const closeScaleModal = () => {
+        modal.classList.remove("active");
+        document.body.style.overflow = "";
+      };
+
+      if (closeModal) closeModal.addEventListener("click", closeScaleModal);
+      if (modal)
+        modal.addEventListener("click", (e) => {
+          if (e.target === modal) closeScaleModal();
+        });
+
+      fileInput.addEventListener("change", function () {
+        if (this.files && this.files.length > 0) {
+          fileNameDisplay.textContent = `Selected: ${this.files[0].name}`;
+          dropZone.classList.add("file-selected");
+        }
+      });
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (fileInput.files.length === 0) {
+          alert("Please upload your resume to proceed.");
+          return;
+        }
+        alert("Application submitted successfully!");
+        closeScaleModal();
+      });
+    </script>
+  </body>
+</html>
